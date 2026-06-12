@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   
   // --- GLOBAL STATE ---
-  let currentLanguage = 'en'; // English by default
+  let currentLanguage = 'ca'; // Catalan by default
   let currentTheme = 'light'; // Light theme by default
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -375,7 +375,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Initial translation trigger
-  translatePage('en');
+  translatePage('ca');
 
   // --- SKILLS PROGRESS TRIGGER ---
   const skillFills = document.querySelectorAll('.skill-fill');
