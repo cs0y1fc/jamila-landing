@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jamila El Yaakoubi | Senior Caregiver &amp; Home Cleaning</title>
+  <meta name="description" content="Interactive landing page of Jamila El Yaakoubi, professional caregiver for the elderly and home cleaning specialist with years of experience and full dedication." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏡</text></svg>">
+
+  <!-- Icons & CSS Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Interactive Floating Background Particles -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Top Navigation & Configuration Bar -->
+  <header>
+    <a href="#" class="logo">
+      <span class="logo-icon">♥</span>
+      <span>Jamila.ElYaakoubi</span>
+    </a>
+    <div class="controls-bar">
+      <!-- Language Tabs Slider Toggler -->
+      <div class="lang-toggle" id="lang-toggle-slider">
+        <div class="lang-slider"></div>
+        <button class="lang-btn active" data-lang="en" aria-label="English Language">EN</button>
+        <button class="lang-btn" data-lang="es" aria-label="Idioma Español">ES</button>
+        <button class="lang-btn" data-lang="ca" aria-label="Idioma Català">CA</button>
+      </div>
+      <!-- Dark/Light Theme Button Switcher -->
+      <button class="theme-btn" id="theme-toggle-btn" aria-label="Toggle Theme">
+        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Dashboard Main Layout Wrapper -->
+  <main class="dashboard-wrapper">
+    <div class="dashboard-grid">
+
+      <!-- HERO BIOGRAPHY CARD -->
+      <section class="dash-card card-hero">
+        <div class="card-glow"></div>
+        <div class="layer-3d">
+          <span class="hero-tag" data-i18n="hero-tag">Senior Caregiver | Professional Home Cleaning</span>
+          <h1 data-i18n="hero-title">Caring for Your Loved Ones with <span class="grad-text">Heart &amp; Dedication</span></h1>
+          <p data-i18n="hero-desc">
+            I am Jamila El Yaakoubi. A professional caregiver for the elderly and home cleaning specialist, offering warm companionship, reliable personal care and a spotless, organized home you can always trust.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="document.getElementById('chat-input').focus();">
+              <i class="fa-solid fa-robot"></i> <span data-i18n="btn-chat">Chat with AI</span>
+            </button>
+            <button class="btn btn-secondary" onclick="document.getElementById('terminal-input').focus();">
+              <i class="fa-solid fa-terminal"></i> <span data-i18n="btn-projects">Try Terminal</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- METRICS & NUMBERS CARD -->
+      <section class="dash-card card-stats">
+        <div class="layer-3d" style="width: 100%; display: flex; justify-content: space-around;">
+          <div class="stat-box">
+            <div class="stat-num">30+</div>
+            <div class="stat-label" data-i18n="stat-proj-lbl">Families Helped</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">8+</div>
+            <div class="stat-label" data-i18n="stat-exp-lbl">Years Exp.</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">100%</div>
+            <div class="stat-label" data-i18n="stat-success-lbl">Dedication</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROFESSIONAL SKILLS MATRIX CARD -->
+      <section class="dash-card card-skills">
+        <div class="card-glow"></div>
+        <div class="layer-3d">
+          <h2><i class="fa-solid fa-hand-holding-heart"></i> <span data-i18n="sec-skills-title">Core Skills</span></h2>
+          <div class="skills-container">
+            <!-- Underlined Elderly Care Skill -->
+            <div class="skill-bar-wrapper">
+              <div class="skill-meta">
+                <span class="skill-name skill-underline" data-i18n="skill-py-sql">Elderly Care &amp; Companionship</span>
+                <span class="skill-val">95%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+
+            <div class="skill-bar-wrapper">
+              <div class="skill-meta">
+                <span class="skill-name" data-i18n="skill-fs">Professional Home Cleaning</span>
+                <span class="skill-val">92%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+
+            <div class="skill-bar-wrapper">
+              <div class="skill-meta">
+                <span class="skill-name" data-i18n="skill-ai">Cooking &amp; Meal Preparation</span>
+                <span class="skill-val">88%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES LIST CARD -->
+      <section class="dash-card card-projects" id="services">
+        <div class="layer-3d">
+          <h2><i class="fa-solid fa-house-chimney-window"></i> <span data-i18n="sec-projects-title">My Services</span></h2>
+          <div class="projects-holder">
+            <!-- Service 1: Elderly Care -->
+            <div class="project-row">
+              <div class="p-icon"><i class="fa-solid fa-user-nurse"></i></div>
+              <div class="p-content">
+                <h3 data-i18n="p1-title">Elderly Care</h3>
+                <p data-i18n="p1-desc">
+                  Personal hygiene assistance, medication reminders, mobility support and warm companionship, with patience, respect and genuine affection for every person.
+                </p>
+                <span class="p-tag underlined" data-i18n="p1-tag">Care &amp; Companionship</span>
+              </div>
+            </div>
+
+            <!-- Service 2: Home Cleaning -->
+            <div class="project-row">
+              <div class="p-icon"><i class="fa-solid fa-broom"></i></div>
+              <div class="p-content">
+                <h3 data-i18n="p2-title">Home Cleaning</h3>
+                <p data-i18n="p2-desc">
+                  Thorough and detailed cleaning of every room, laundry, ironing and home organization, leaving your house fresh, healthy and impeccable.
+                </p>
+                <span class="p-tag" data-i18n="p2-tag">Cleaning &amp; Ironing</span>
+              </div>
+            </div>
+
+            <!-- Service 3: Meals & Errands -->
+            <div class="project-row">
+              <div class="p-icon"><i class="fa-solid fa-utensils"></i></div>
+              <div class="p-content">
+                <h3 data-i18n="p3-title">Meals &amp; Errands</h3>
+                <p data-i18n="p3-desc">
+                  Healthy home-cooked meals adapted to dietary needs, grocery shopping, pharmacy errands and accompaniment to medical appointments.
+                </p>
+                <span class="p-tag underlined" data-i18n="p3-tag">Cooking &amp; Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI ASSISTANT CHATBOT CARD -->
+      <section class="dash-card card-chatbot">
+        <div class="chatbot-wrapper layer-3d">
+          <h2><i class="fa-solid fa-comment-dots"></i> <span data-i18n="sec-chatbot-title">Jamila AI Assistant</span></h2>
+
+          <!-- Chat Messages Container -->
+          <div class="chatbot-box" id="chat-body">
+            <!-- Messages render dynamically via JS -->
+          </div>
+
+          <!-- Quick Suggestion Buttons -->
+          <div class="chat-suggestions">
+            <button class="sug-btn" data-i18n="sug-proj">Services</button>
+            <button class="sug-btn" data-i18n="sug-stack">Experience</button>
+            <button class="sug-btn" data-i18n="sug-contact">Contact Info</button>
+            <button class="sug-btn" data-i18n="sug-hire">Hire Me</button>
+          </div>
+
+          <!-- Message Input controls -->
+          <div class="chat-controls">
+            <input type="text" id="chat-input" placeholder="Ask me about Jamila..." data-i18n="chat-placeholder" autocomplete="off" />
+            <button id="chat-send-btn" aria-label="Send message">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RETRO UNIX TERMINAL COMMAND BOX CARD -->
+      <section class="dash-card card-terminal">
+        <div class="layer-3d">
+          <h2><i class="fa-solid fa-terminal"></i> <span data-i18n="sec-terminal-title">Interactive Terminal</span></h2>
+
+          <!-- Terminal Box Emulator -->
+          <div class="terminal-box">
+            <div class="term-line" id="terminal-body" data-i18n="term-welcome">
+              Jamila El Yaakoubi Service Terminal (v1.0.0-stable)
+              Type 'help' to list available commands (e.g. 'services', 'about', 'clear').
+            </div>
+            <div class="term-input-row">
+              <span class="term-prompt">guest@jamila:~$</span>
+              <input type="text" id="terminal-input" placeholder="type command..." data-i18n="term-prompt-placeholder" autocomplete="off" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
